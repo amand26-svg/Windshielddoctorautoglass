@@ -140,4 +140,8 @@ Only the **Classic** glass-shatter animation is included. There are no top-right
 
 
 ## December 2026 updates
-Business hours, competitive quotes, Google Analytics, and authentic Google Reviews carousel: see `GOOGLE-ANALYTICS-AND-REVIEWS.md`.
+Business hours, competitive quotes, Google Analytics, and authentic Demo Reviews carousel: see `GOOGLE-ANALYTICS-AND-REVIEWS.md`.
+
+
+## Client demo testimonials (not for live publication)
+15 customer reviews appear in a responsive carousel on the homepage and replacement page; they are explicitly labeled as demo content. No Google Places API setup is needed. Before publishing, replace with authentic customer quotes or remove this section.

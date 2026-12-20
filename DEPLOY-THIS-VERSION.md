@@ -43,8 +43,6 @@ The quote endpoint now uses Vercel's Web Standard handler (`export default { fet
 
 **Security:** If a Resend key has appeared in a screenshot, rotate the key in Resend and update it in Vercel. Never include the secret in an uploaded website ZIP.
 
-## December 2026 — business hours, Google tag and reviews
+## December 2026 — website updates and demo testimonials
 
-This version includes 9 AM–5 PM Monday–Friday hours, competitive quotes, and the Google tag `G-VLWH8H3111` on all pages. A responsive Google Reviews carousel appears immediately below the service links on the homepage and on the windshield replacement page.
-
-**Google reviews require additional setup**: In Vercel Production environment variables, set `GOOGLE_PLACES_API_KEY` (Secret) and `GOOGLE_PLACE_ID` for the correct Windshield Doctor Auto Glass business profile at the Sarnia location, then redeploy the updated source files. See `GOOGLE-ANALYTICS-AND-REVIEWS.md` for step-by-step instructions and API billing considerations. Until configured, the site shows a Google Maps review link, not fictional testimonials.
+Site has Monday–Friday 9 AM–5 PM business hours, competitive quote messaging, and Google Analytics `G-VLWH8H3111`. It also includes an **18-card customer reviews carousel**. Google Places API and Google review authentication are not used by this demo; please replace the placeholder testimonials with genuine reviews (or remove them) before public release. See `GOOGLE-ANALYTICS-AND-REVIEWS.md`.
