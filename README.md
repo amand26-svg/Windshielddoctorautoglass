@@ -137,3 +137,7 @@ are unchanged. See `VERCEL-EMAIL-SETUP.md` for email delivery configuration.
 ### Final published intro choice
 
 Only the **Classic** glass-shatter animation is included. There are no top-right animation selection buttons, impact-hole variant, or hammer-fix variant. The classic animation runs automatically once per browser session on the homepage, lasts approximately 1.9 seconds, and retains transparent glass, light-blue cracks, a skip button, and reduced-motion/data-saving support. To review it again, add `?previewIntro=1` to the homepage URL.
+
+
+## December 2026 updates
+Business hours, competitive quotes, Google Analytics, and authentic Google Reviews carousel: see `GOOGLE-ANALYTICS-AND-REVIEWS.md`.
